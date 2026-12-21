@@ -1042,6 +1042,28 @@ TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:darts-v2-20261221@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261221T193000
+DTEND;TZID=Europe/Amsterdam:20261221T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 1 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n② Doubles Trainin
+ g – 20 min (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min 
+ (alleen 2-40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaa
+ rd)\n\nFOCUS: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 
+ 1 sec naar het doel.\n\nEENMALIG: bull-test na het inwerpen: 3× 10 pijle
+ n op de bull\, foto na elke 10.\n\nLOGGEN: zeg 'ik ga trainen' in de Clau
+ de-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10
+ \, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:darts-v2-20261222@darts-plan
 DTSTAMP:20261221T162131Z
 SEQUENCE:0
@@ -1054,10 +1076,9 @@ DESCRIPTION:Week 1 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN
  \, 6 pijlen\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, doubl
  e out\, niveau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min 
  (301\, double out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint
-  met je vaste openingsbeurt. Vries-uitzwaai.\n\nEENMALIG: bull-test na he
- t inwerpen: 3× 10 pijlen op de bull\, foto na elke 10.\n\nLOGGEN: zeg 'i
- k ga trainen' in de Claude-chat\; stuur na afloop de eindschermen (foto/s
- creenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+  met je vaste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga traine
+ n' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\
+ , gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts Combi (60 min)
