@@ -1044,7 +1044,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:darts-v2-20261221@darts-plan
 DTSTAMP:20261221T162131Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;TZID=Europe/Amsterdam:20261221T193000
 DTEND;TZID=Europe/Amsterdam:20261221T203000
 SUMMARY:Darts Doublesdag (60 min)
@@ -1053,10 +1053,12 @@ DESCRIPTION:Week 1 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN
  g – 20 min (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min 
  (alleen 2-40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaa
  rd)\n\nFOCUS: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 
- 1 sec naar het doel.\n\nEENMALIG: bull-test na het inwerpen: 3× 10 pijle
- n op de bull\, foto na elke 10.\n\nLOGGEN: zeg 'ik ga trainen' in de Clau
- de-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10
- \, uitzwaai x/10 en piek-hartslag.
+ 1 sec naar het doel.\n\nEENMALIG BULL-TEST na het inwerpen: speel ⑥ Sco
+ re Training\, 10 rondes\, maar richt op de bull (30 pijlen). De Omni legt
+  elke pijl vast. Stuur daarna een screenshot van de heatmap (spel openen 
+ → details). Niet loggen als Score gem.\n\nLOGGEN: zeg 'ik ga trainen' i
+ n de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, ge
+ voel 0-10\, uitzwaai x/10 en piek-hartslag.
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts Doublesdag (60 min)
