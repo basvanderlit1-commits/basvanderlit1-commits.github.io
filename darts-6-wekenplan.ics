@@ -1,9 +1,9 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//Darts 6-wekenplan//NL
+PRODID:-//Darts trainingsplan//NL
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Darts 6-wekenplan
+X-WR-CALNAME:Darts trainingsplan
 X-WR-TIMEZONE:Europe/Amsterdam
 BEGIN:VTIMEZONE
 TZID:Europe/Amsterdam
@@ -1039,6 +1039,1875 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Darts W6: Evaluatie (60 min)
 TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20261222@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261222T193000
+DTEND;TZID=Europe/Amsterdam:20261222T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 1 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑥ Score Training 
+ – 10 min (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61
+ \, 6 pijlen\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, doubl
+ e out\, niveau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min 
+ (301\, double out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint
+  met je vaste openingsbeurt. Vries-uitzwaai.\n\nEENMALIG: bull-test na he
+ t inwerpen: 3× 10 pijlen op de bull\, foto na elke 10.\n\nLOGGEN: zeg 'i
+ k ga trainen' in de Claude-chat\; stuur na afloop de eindschermen (foto/s
+ creenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20261223@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261223T193000
+DTEND;TZID=Europe/Amsterdam:20261223T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 1 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n④ Random Checkout
+  – 15 min (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑤ 121 Checkout –
+  20 min (start 61\, 6 pijlen\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 20
+  min (501\, double out\, niveau 8\, best of 3)\n\nFOCUS: Zelfde rustige t
+ empo als thuis. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de Clau
+ de-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10
+ \, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20261224@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261224T193000
+DTEND;TZID=Europe/Amsterdam:20261224T203000
+SUMMARY:Darts Scoordag (60 min)
+DESCRIPTION:Week 1 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑥ Score Training 
+ – 35 min (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spe
+ l\n⑦ Singles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naa
+ r het doel. 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik 
+ ga trainen' in de Claude-chat\; stuur na afloop de eindschermen (foto/scr
+ eenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20261225@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261225T193000
+DTEND;TZID=Europe/Amsterdam:20261225T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 1 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n④ Random Checkout
+  – 15 min (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot 
+ – 40 min (501\, double out\, niveau 8\, best of 3) · 4 potten met inze
+ t\; verlies 1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet s
+ neller gaan gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; st
+ uur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai 
+ x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20261226@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261226T193000
+DTEND;TZID=Europe/Amsterdam:20261226T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 1 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout 
+ – 20 min (start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (sta
+ ndaard)\n⑨ X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 l
+ eg) · 4 legs met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwa
+ ai.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de
+  eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-har
+ tslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20261227@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261227T193000
+DTEND;TZID=Europe/Amsterdam:20261227T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 1 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (45 min)\n① Around The Clock – 5 min (standaard)\n② Doubles Trainin
+ g – 20 min (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (
+ 10 rondes\, richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en s
+ tuur je weekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Cla
+ ude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-1
+ 0\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20261228@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261228T193000
+DTEND;TZID=Europe/Amsterdam:20261228T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 2 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n② Doubles Trainin
+ g – 20 min (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min 
+ (alleen 2-40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaa
+ rd)\n\nFOCUS: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 
+ 1 sec naar het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; s
+ tuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai
+  x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20261229@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261229T193000
+DTEND;TZID=Europe/Amsterdam:20261229T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 2 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑥ Score Training 
+ – 10 min (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61
+ \, 6 pijlen\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, doubl
+ e out\, niveau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min 
+ (301\, double out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint
+  met je vaste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga traine
+ n' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\
+ , gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20261230@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261230T193000
+DTEND;TZID=Europe/Amsterdam:20261230T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 2 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n④ Random Checkout
+  – 15 min (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑤ 121 Checkout –
+  20 min (start 61\, 6 pijlen\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 20
+  min (501\, double out\, niveau 8\, best of 3)\n\nFOCUS: Zelfde rustige t
+ empo als thuis. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de Clau
+ de-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10
+ \, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20261231@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20261231T193000
+DTEND;TZID=Europe/Amsterdam:20261231T203000
+SUMMARY:Darts Scoordag (60 min)
+DESCRIPTION:Week 2 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑥ Score Training 
+ – 35 min (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spe
+ l\n⑦ Singles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naa
+ r het doel. 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik 
+ ga trainen' in de Claude-chat\; stuur na afloop de eindschermen (foto/scr
+ eenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270101@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270101T193000
+DTEND;TZID=Europe/Amsterdam:20270101T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 2 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n④ Random Checkout
+  – 15 min (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot 
+ – 40 min (501\, double out\, niveau 8\, best of 3) · 4 potten met inze
+ t\; verlies 1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet s
+ neller gaan gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; st
+ uur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai 
+ x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270102@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270102T193000
+DTEND;TZID=Europe/Amsterdam:20270102T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 2 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout 
+ – 20 min (start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (sta
+ ndaard)\n⑨ X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 l
+ eg) · 4 legs met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwa
+ ai.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de
+  eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-har
+ tslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270103@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270103T193000
+DTEND;TZID=Europe/Amsterdam:20270103T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 2 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (45 min)\n① Around The Clock – 5 min (standaard)\n② Doubles Trainin
+ g – 20 min (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (
+ 10 rondes\, richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en s
+ tuur je weekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Cla
+ ude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-1
+ 0\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270104@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270104T193000
+DTEND;TZID=Europe/Amsterdam:20270104T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 3 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n② Doubles Trainin
+ g – 20 min (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min 
+ (alleen 2-40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaa
+ rd)\n\nFOCUS: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 
+ 1 sec naar het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; s
+ tuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai
+  x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270105@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270105T193000
+DTEND;TZID=Europe/Amsterdam:20270105T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 3 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑥ Score Training 
+ – 10 min (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61
+ \, 6 pijlen\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, doubl
+ e out\, niveau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min 
+ (301\, double out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint
+  met je vaste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga traine
+ n' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\
+ , gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270106@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270106T193000
+DTEND;TZID=Europe/Amsterdam:20270106T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 3 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n④ Random Checkout
+  – 15 min (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑤ 121 Checkout –
+  20 min (start 61\, 6 pijlen\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 20
+  min (501\, double out\, niveau 8\, best of 3)\n\nFOCUS: Zelfde rustige t
+ empo als thuis. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de Clau
+ de-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10
+ \, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270107@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270107T193000
+DTEND;TZID=Europe/Amsterdam:20270107T203000
+SUMMARY:Darts Scoordag (60 min)
+DESCRIPTION:Week 3 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑥ Score Training 
+ – 35 min (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spe
+ l\n⑦ Singles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naa
+ r het doel. 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik 
+ ga trainen' in de Claude-chat\; stuur na afloop de eindschermen (foto/scr
+ eenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270108@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270108T193000
+DTEND;TZID=Europe/Amsterdam:20270108T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 3 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n④ Random Checkout
+  – 15 min (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot 
+ – 40 min (501\, double out\, niveau 8\, best of 3) · 4 potten met inze
+ t\; verlies 1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet s
+ neller gaan gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; st
+ uur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai 
+ x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270109@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270109T193000
+DTEND;TZID=Europe/Amsterdam:20270109T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 3 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout 
+ – 20 min (start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (sta
+ ndaard)\n⑨ X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 l
+ eg) · 4 legs met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwa
+ ai.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de
+  eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-har
+ tslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270110@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270110T193000
+DTEND;TZID=Europe/Amsterdam:20270110T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 3 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (45 min)\n① Around The Clock – 5 min (standaard)\n② Doubles Trainin
+ g – 20 min (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (
+ 10 rondes\, richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en s
+ tuur je weekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Cla
+ ude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-1
+ 0\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270111@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270111T193000
+DTEND;TZID=Europe/Amsterdam:20270111T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 4 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n② Doubles Trainin
+ g – 20 min (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min 
+ (alleen 2-40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaa
+ rd)\n\nFOCUS: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 
+ 1 sec naar het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; s
+ tuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai
+  x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270112@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270112T193000
+DTEND;TZID=Europe/Amsterdam:20270112T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 4 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑥ Score Training 
+ – 10 min (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61
+ \, 6 pijlen\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, doubl
+ e out\, niveau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min 
+ (301\, double out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint
+  met je vaste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga traine
+ n' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\
+ , gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270113@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270113T193000
+DTEND;TZID=Europe/Amsterdam:20270113T230000
+SUMMARY:Darts competitie: Wheels & Arrows (thuis)
+DESCRIPTION:Week 4 · Opnieuw ijken: worp + richtpunt doubles\nPirates 7 
+ vs Wheels & Arrows · aanvang 20:00 · Dezibel\, Wilhelminalaan 1\, Harme
+ len\n\nINWERPEN (10 min\, voor aanvang)\n· Vaste openingsbeurt: 3 beurte
+ n op de T20 met vries-uitzwaai\n· 3 pijlen op D16\, D8 en D20\n\nTIJDENS
+ \n· Bij spanning niet sneller gooien\n· Routine + 'soepel' bij elke pij
+ l op een dubbel\n\nNA AFLOOP: zeg 'competitie' in de Claude-chat met de u
+ itslagen\, gevoel 0-10 en piek-hartslag.
+LOCATION:Dezibel\, Wilhelminalaan 1\, Harmelen
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts competitie: Wheels & Arrows (thuis)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270114@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270114T193000
+DTEND;TZID=Europe/Amsterdam:20270114T203000
+SUMMARY:Darts Scoordag (60 min)
+DESCRIPTION:Week 4 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑥ Score Training 
+ – 35 min (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spe
+ l\n⑦ Singles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naa
+ r het doel. 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik 
+ ga trainen' in de Claude-chat\; stuur na afloop de eindschermen (foto/scr
+ eenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270115@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270115T193000
+DTEND;TZID=Europe/Amsterdam:20270115T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 4 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n④ Random Checkout
+  – 15 min (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot 
+ – 40 min (501\, double out\, niveau 8\, best of 3) · 4 potten met inze
+ t\; verlies 1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet s
+ neller gaan gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; st
+ uur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai 
+ x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270116@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270116T193000
+DTEND;TZID=Europe/Amsterdam:20270116T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 4 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (60 min)\n① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout 
+ – 20 min (start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (sta
+ ndaard)\n⑨ X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 l
+ eg) · 4 legs met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwa
+ ai.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de
+  eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-har
+ tslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270117@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270117T193000
+DTEND;TZID=Europe/Amsterdam:20270117T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 4 · Opnieuw ijken: worp + richtpunt doubles\n\nBLOKKEN 
+ (45 min)\n① Around The Clock – 5 min (standaard)\n② Doubles Trainin
+ g – 20 min (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (
+ 10 rondes\, richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en s
+ tuur je weekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Cla
+ ude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-1
+ 0\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270118@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270118T193000
+DTEND;TZID=Europe/Amsterdam:20270118T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 5 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min (alleen 2-
+ 40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaard)\n\nFOC
+ US: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 1 sec naar
+  het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na af
+ loop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en p
+ iek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270119@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270119T193000
+DTEND;TZID=Europe/Amsterdam:20270119T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 5 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 10 min
+  (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61\, 6 pijle
+ n\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, double out\, ni
+ veau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min (301\, dou
+ ble out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint met je va
+ ste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de C
+ laude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0
+ -10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270120@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270120T193000
+DTEND;TZID=Europe/Amsterdam:20270120T203000
+SUMMARY:Darts Scoordag (i.p.v. do) (60 min)
+DESCRIPTION:Week 5 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 35 min
+  (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spel\n⑦ Sin
+ gles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naar het doel
+ . 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik ga trainen
+ ' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\,
+  gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (i.p.v. do) (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270121@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270121T193000
+DTEND;TZID=Europe/Amsterdam:20270121T230000
+SUMMARY:Darts competitie: DCV 1 Altijd wat (uit)
+DESCRIPTION:Week 5 · Scoren en finishen koppelen\nPirates 7 vs DCV 1 Alt
+ ijd wat · aanvang 20:00 · C.V.V. Vriendenschaar\n\nINWERPEN (10 min\, v
+ oor aanvang)\n· Vaste openingsbeurt: 3 beurten op de T20 met vries-uitzw
+ aai\n· 3 pijlen op D16\, D8 en D20\n\nTIJDENS\n· Bij spanning niet snel
+ ler gooien\n· Routine + 'soepel' bij elke pijl op een dubbel\n\nNA AFLOO
+ P: zeg 'competitie' in de Claude-chat met de uitslagen\, gevoel 0-10 en p
+ iek-hartslag.
+LOCATION:C.V.V. Vriendenschaar
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts competitie: DCV 1 Altijd wat (uit)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270122@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270122T193000
+DTEND;TZID=Europe/Amsterdam:20270122T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 5 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n④ Random Checkout – 15 mi
+ n (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot – 40 min 
+ (501\, double out\, niveau 8\, best of 3) · 4 potten met inzet\; verlies
+  1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet sneller gaan
+  gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na aflo
+ op de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en pie
+ k-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270123@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270123T193000
+DTEND;TZID=Europe/Amsterdam:20270123T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 5 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout – 20 min (
+ start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (standaard)\n⑨
+  X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 leg) · 4 leg
+ s met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwaai.\n\nLOGGE
+ N: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de eindscherme
+ n (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270124@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270124T193000
+DTEND;TZID=Europe/Amsterdam:20270124T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 5 · Scoren en finishen koppelen\n\nBLOKKEN (45 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (10 rondes\
+ , richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en stuur je we
+ ekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\;
+  stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwa
+ ai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270125@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270125T193000
+DTEND;TZID=Europe/Amsterdam:20270125T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 6 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min (alleen 2-
+ 40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaard)\n\nFOC
+ US: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 1 sec naar
+  het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na af
+ loop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en p
+ iek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270126@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270126T193000
+DTEND;TZID=Europe/Amsterdam:20270126T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 6 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 10 min
+  (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61\, 6 pijle
+ n\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, double out\, ni
+ veau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min (301\, dou
+ ble out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint met je va
+ ste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de C
+ laude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0
+ -10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270127@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270127T193000
+DTEND;TZID=Europe/Amsterdam:20270127T230000
+SUMMARY:Darts competitie: Hoxemacoa 2 (thuis)
+DESCRIPTION:Week 6 · Scoren en finishen koppelen\nPirates 7 vs Hoxemacoa
+  2 · aanvang 20:00 · Dezibel\, Wilhelminalaan 1\, Harmelen\n\nINWERPEN 
+ (10 min\, voor aanvang)\n· Vaste openingsbeurt: 3 beurten op de T20 met 
+ vries-uitzwaai\n· 3 pijlen op D16\, D8 en D20\n\nTIJDENS\n· Bij spannin
+ g niet sneller gooien\n· Routine + 'soepel' bij elke pijl op een dubbel\
+ n\nNA AFLOOP: zeg 'competitie' in de Claude-chat met de uitslagen\, gevoe
+ l 0-10 en piek-hartslag.
+LOCATION:Dezibel\, Wilhelminalaan 1\, Harmelen
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts competitie: Hoxemacoa 2 (thuis)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270128@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270128T193000
+DTEND;TZID=Europe/Amsterdam:20270128T203000
+SUMMARY:Darts Scoordag (60 min)
+DESCRIPTION:Week 6 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 35 min
+  (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spel\n⑦ Sin
+ gles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naar het doel
+ . 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik ga trainen
+ ' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\,
+  gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270129@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270129T193000
+DTEND;TZID=Europe/Amsterdam:20270129T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 6 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n④ Random Checkout – 15 mi
+ n (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot – 40 min 
+ (501\, double out\, niveau 8\, best of 3) · 4 potten met inzet\; verlies
+  1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet sneller gaan
+  gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na aflo
+ op de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en pie
+ k-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270130@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270130T193000
+DTEND;TZID=Europe/Amsterdam:20270130T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 6 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout – 20 min (
+ start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (standaard)\n⑨
+  X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 leg) · 4 leg
+ s met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwaai.\n\nLOGGE
+ N: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de eindscherme
+ n (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270131@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270131T193000
+DTEND;TZID=Europe/Amsterdam:20270131T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 6 · Scoren en finishen koppelen\n\nBLOKKEN (45 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (10 rondes\
+ , richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en stuur je we
+ ekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\;
+  stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwa
+ ai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270201@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270201T193000
+DTEND;TZID=Europe/Amsterdam:20270201T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 7 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min (alleen 2-
+ 40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaard)\n\nFOC
+ US: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 1 sec naar
+  het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na af
+ loop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en p
+ iek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270202@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270202T193000
+DTEND;TZID=Europe/Amsterdam:20270202T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 7 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 10 min
+  (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61\, 6 pijle
+ n\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, double out\, ni
+ veau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min (301\, dou
+ ble out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint met je va
+ ste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de C
+ laude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0
+ -10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270203@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270203T193000
+DTEND;TZID=Europe/Amsterdam:20270203T230000
+SUMMARY:Darts competitie: Flying Tonnie's (thuis)
+DESCRIPTION:Week 7 · Scoren en finishen koppelen\nPirates 7 vs Flying To
+ nnie's · aanvang 20:00 · Dezibel\, Wilhelminalaan 1\, Harmelen\n\nINWER
+ PEN (10 min\, voor aanvang)\n· Vaste openingsbeurt: 3 beurten op de T20 
+ met vries-uitzwaai\n· 3 pijlen op D16\, D8 en D20\n\nTIJDENS\n· Bij spa
+ nning niet sneller gooien\n· Routine + 'soepel' bij elke pijl op een dub
+ bel\n\nNA AFLOOP: zeg 'competitie' in de Claude-chat met de uitslagen\, g
+ evoel 0-10 en piek-hartslag.
+LOCATION:Dezibel\, Wilhelminalaan 1\, Harmelen
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts competitie: Flying Tonnie's (thuis)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270204@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270204T193000
+DTEND;TZID=Europe/Amsterdam:20270204T203000
+SUMMARY:Darts Scoordag (60 min)
+DESCRIPTION:Week 7 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 35 min
+  (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spel\n⑦ Sin
+ gles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naar het doel
+ . 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik ga trainen
+ ' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\,
+  gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270205@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270205T193000
+DTEND;TZID=Europe/Amsterdam:20270205T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 7 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n④ Random Checkout – 15 mi
+ n (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot – 40 min 
+ (501\, double out\, niveau 8\, best of 3) · 4 potten met inzet\; verlies
+  1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet sneller gaan
+  gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na aflo
+ op de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en pie
+ k-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270206@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270206T193000
+DTEND;TZID=Europe/Amsterdam:20270206T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 7 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout – 20 min (
+ start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (standaard)\n⑨
+  X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 leg) · 4 leg
+ s met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwaai.\n\nLOGGE
+ N: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de eindscherme
+ n (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270207@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270207T193000
+DTEND;TZID=Europe/Amsterdam:20270207T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 7 · Scoren en finishen koppelen\n\nBLOKKEN (45 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (10 rondes\
+ , richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en stuur je we
+ ekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\;
+  stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwa
+ ai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270208@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270208T193000
+DTEND;TZID=Europe/Amsterdam:20270208T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 8 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min (alleen 2-
+ 40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaard)\n\nFOC
+ US: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 1 sec naar
+  het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na af
+ loop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en p
+ iek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270209@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270209T193000
+DTEND;TZID=Europe/Amsterdam:20270209T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 8 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 10 min
+  (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61\, 6 pijle
+ n\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, double out\, ni
+ veau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min (301\, dou
+ ble out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint met je va
+ ste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de C
+ laude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0
+ -10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270210@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270210T193000
+DTEND;TZID=Europe/Amsterdam:20270210T203000
+SUMMARY:Darts Drukdag (i.p.v. vr) (60 min)
+DESCRIPTION:Week 8 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n④ Random Checkout – 15 mi
+ n (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot – 40 min 
+ (501\, double out\, niveau 8\, best of 3) · 4 potten met inzet\; verlies
+  1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet sneller gaan
+  gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na aflo
+ op de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en pie
+ k-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (i.p.v. vr) (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270211@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270211T193000
+DTEND;TZID=Europe/Amsterdam:20270211T203000
+SUMMARY:Darts Scoordag (60 min)
+DESCRIPTION:Week 8 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 35 min
+  (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spel\n⑦ Sin
+ gles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naar het doel
+ . 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik ga trainen
+ ' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\,
+  gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270212@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270212T193000
+DTEND;TZID=Europe/Amsterdam:20270212T230000
+SUMMARY:Darts competitie: Rooie brug 2 (thuis)
+DESCRIPTION:Week 8 · Scoren en finishen koppelen\nPirates 7 vs Rooie bru
+ g 2 · aanvang 20:00 · Dezibel\, Wilhelminalaan 1\, Harmelen\n\nINWERPEN
+  (10 min\, voor aanvang)\n· Vaste openingsbeurt: 3 beurten op de T20 met
+  vries-uitzwaai\n· 3 pijlen op D16\, D8 en D20\n\nTIJDENS\n· Bij spanni
+ ng niet sneller gooien\n· Routine + 'soepel' bij elke pijl op een dubbel
+ \n\nNA AFLOOP: zeg 'competitie' in de Claude-chat met de uitslagen\, gevo
+ el 0-10 en piek-hartslag.
+LOCATION:Dezibel\, Wilhelminalaan 1\, Harmelen
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts competitie: Rooie brug 2 (thuis)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270213@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270213T193000
+DTEND;TZID=Europe/Amsterdam:20270213T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 8 · Scoren en finishen koppelen\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout – 20 min (
+ start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (standaard)\n⑨
+  X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 leg) · 4 leg
+ s met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwaai.\n\nLOGGE
+ N: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de eindscherme
+ n (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270214@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270214T193000
+DTEND;TZID=Europe/Amsterdam:20270214T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 8 · Scoren en finishen koppelen\n\nBLOKKEN (45 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (10 rondes\
+ , richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en stuur je we
+ ekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\;
+  stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwa
+ ai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270215@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270215T193000
+DTEND;TZID=Europe/Amsterdam:20270215T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 9 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n①
+  Around The Clock – 5 min (standaard)\n② Doubles Training – 20 min 
+ (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min (alleen 2-40\
+ , 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaard)\n\nFOCUS:
+  Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 1 sec naar he
+ t doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloo
+ p de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek
+ -hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270216@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270216T193000
+DTEND;TZID=Europe/Amsterdam:20270216T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 9 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n①
+  Around The Clock – 5 min (standaard)\n⑥ Score Training – 10 min (1
+ 0 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61\, 6 pijlen\,
+  +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, double out\, nivea
+ u 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min (301\, double
+  out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint met je vaste
+  openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de Clau
+ de-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10
+ \, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270217@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270217T193000
+DTEND;TZID=Europe/Amsterdam:20270217T230000
+SUMMARY:Darts competitie: Eigenweize 3 (thuis)
+DESCRIPTION:Week 9 · Overzetten naar competitie\nPirates 7 vs Eigenweize
+  3 · aanvang 20:00 · Dezibel\, Wilhelminalaan 1\, Harmelen\n\nINWERPEN 
+ (10 min\, voor aanvang)\n· Vaste openingsbeurt: 3 beurten op de T20 met 
+ vries-uitzwaai\n· 3 pijlen op D16\, D8 en D20\n\nTIJDENS\n· Bij spannin
+ g niet sneller gooien\n· Routine + 'soepel' bij elke pijl op een dubbel\
+ n\nNA AFLOOP: zeg 'competitie' in de Claude-chat met de uitslagen\, gevoe
+ l 0-10 en piek-hartslag.
+LOCATION:Dezibel\, Wilhelminalaan 1\, Harmelen
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts competitie: Eigenweize 3 (thuis)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270218@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270218T193000
+DTEND;TZID=Europe/Amsterdam:20270218T203000
+SUMMARY:Darts Scoordag (60 min)
+DESCRIPTION:Week 9 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n①
+  Around The Clock – 5 min (standaard)\n⑥ Score Training – 35 min (1
+ 0 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spel\n⑦ Single
+ s Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naar het doel. 3
+ x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik ga trainen' i
+ n de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, ge
+ voel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270219@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270219T193000
+DTEND;TZID=Europe/Amsterdam:20270219T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 9 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n①
+  Around The Clock – 5 min (standaard)\n④ Random Checkout – 15 min (
+ alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot – 40 min (50
+ 1\, double out\, niveau 8\, best of 3) · 4 potten met inzet\; verlies 1e
+  leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet sneller gaan go
+ oien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop 
+ de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-h
+ artslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270220@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270220T193000
+DTEND;TZID=Europe/Amsterdam:20270220T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 9 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n①
+  Around The Clock – 5 min (standaard)\n⑤ 121 Checkout – 20 min (sta
+ rt 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (standaard)\n⑨ X0
+ 1 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 leg) · 4 legs m
+ et inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwaai.\n\nLOGGEN: 
+ zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de eindschermen (
+ foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270221@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270221T193000
+DTEND;TZID=Europe/Amsterdam:20270221T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 9 · Overzetten naar competitie\n\nBLOKKEN (45 min)\n①
+  Around The Clock – 5 min (standaard)\n② Doubles Training – 20 min 
+ (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (10 rondes\, r
+ icht T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en stuur je weekc
+ ijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; st
+ uur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai 
+ x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270222@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270222T193000
+DTEND;TZID=Europe/Amsterdam:20270222T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 10 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min (alleen 2-
+ 40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaard)\n\nFOC
+ US: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 1 sec naar
+  het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na af
+ loop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en p
+ iek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270223@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270223T193000
+DTEND;TZID=Europe/Amsterdam:20270223T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 10 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 10 min
+  (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61\, 6 pijle
+ n\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, double out\, ni
+ veau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min (301\, dou
+ ble out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint met je va
+ ste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de C
+ laude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0
+ -10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270224@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270224T193000
+DTEND;TZID=Europe/Amsterdam:20270224T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 10 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n④ Random Checkout – 15 mi
+ n (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑤ 121 Checkout – 20 min (s
+ tart 61\, 6 pijlen\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 20 min (501\
+ , double out\, niveau 8\, best of 3)\n\nFOCUS: Zelfde rustige tempo als t
+ huis. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; 
+ stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaa
+ i x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270225@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270225T193000
+DTEND;TZID=Europe/Amsterdam:20270225T203000
+SUMMARY:Darts Scoordag (60 min)
+DESCRIPTION:Week 10 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 35 min
+  (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spel\n⑦ Sin
+ gles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naar het doel
+ . 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik ga trainen
+ ' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\,
+  gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270226@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270226T193000
+DTEND;TZID=Europe/Amsterdam:20270226T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 10 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n④ Random Checkout – 15 mi
+ n (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot – 40 min 
+ (501\, double out\, niveau 8\, best of 3) · 4 potten met inzet\; verlies
+  1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet sneller gaan
+  gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na aflo
+ op de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en pie
+ k-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270227@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270227T193000
+DTEND;TZID=Europe/Amsterdam:20270227T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 10 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout – 20 min (
+ start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (standaard)\n⑨
+  X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 leg) · 4 leg
+ s met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwaai.\n\nLOGGE
+ N: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de eindscherme
+ n (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270228@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270228T193000
+DTEND;TZID=Europe/Amsterdam:20270228T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 10 · Overzetten naar competitie\n\nBLOKKEN (45 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (10 rondes\
+ , richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en stuur je we
+ ekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\;
+  stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwa
+ ai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270301@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270301T193000
+DTEND;TZID=Europe/Amsterdam:20270301T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 11 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min (alleen 2-
+ 40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaard)\n\nFOC
+ US: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 1 sec naar
+  het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na af
+ loop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en p
+ iek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270302@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270302T193000
+DTEND;TZID=Europe/Amsterdam:20270302T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 11 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 10 min
+  (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61\, 6 pijle
+ n\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, double out\, ni
+ veau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min (301\, dou
+ ble out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint met je va
+ ste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de C
+ laude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0
+ -10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270303@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270303T193000
+DTEND;TZID=Europe/Amsterdam:20270303T203000
+SUMMARY:Darts Scoordag (i.p.v. do) (60 min)
+DESCRIPTION:Week 11 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 35 min
+  (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spel\n⑦ Sin
+ gles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naar het doel
+ . 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik ga trainen
+ ' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\,
+  gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (i.p.v. do) (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270304@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270304T193000
+DTEND;TZID=Europe/Amsterdam:20270304T230000
+SUMMARY:Darts competitie: Trippo Hippo (uit)
+DESCRIPTION:Week 11 · Overzetten naar competitie\nPirates 7 vs Trippo Hi
+ ppo · aanvang 20:00 · Sportcafé Hippo-Pot-Um-Us\n\nINWERPEN (10 min\, 
+ voor aanvang)\n· Vaste openingsbeurt: 3 beurten op de T20 met vries-uitz
+ waai\n· 3 pijlen op D16\, D8 en D20\n\nTIJDENS\n· Bij spanning niet sne
+ ller gooien\n· Routine + 'soepel' bij elke pijl op een dubbel\n\nNA AFLO
+ OP: zeg 'competitie' in de Claude-chat met de uitslagen\, gevoel 0-10 en 
+ piek-hartslag.
+LOCATION:Sportcafé Hippo-Pot-Um-Us
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts competitie: Trippo Hippo (uit)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270305@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270305T193000
+DTEND;TZID=Europe/Amsterdam:20270305T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 11 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n④ Random Checkout – 15 mi
+ n (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot – 40 min 
+ (501\, double out\, niveau 8\, best of 3) · 4 potten met inzet\; verlies
+  1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet sneller gaan
+  gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na aflo
+ op de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en pie
+ k-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270306@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270306T193000
+DTEND;TZID=Europe/Amsterdam:20270306T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 11 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout – 20 min (
+ start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (standaard)\n⑨
+  X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 leg) · 4 leg
+ s met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwaai.\n\nLOGGE
+ N: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de eindscherme
+ n (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270307@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270307T193000
+DTEND;TZID=Europe/Amsterdam:20270307T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 11 · Overzetten naar competitie\n\nBLOKKEN (45 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (10 rondes\
+ , richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en stuur je we
+ ekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\;
+  stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwa
+ ai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270308@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270308T193000
+DTEND;TZID=Europe/Amsterdam:20270308T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 12 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min (alleen 2-
+ 40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaard)\n\nFOC
+ US: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 1 sec naar
+  het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na af
+ loop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en p
+ iek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270309@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270309T193000
+DTEND;TZID=Europe/Amsterdam:20270309T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 12 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 10 min
+  (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61\, 6 pijle
+ n\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, double out\, ni
+ veau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min (301\, dou
+ ble out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint met je va
+ ste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de C
+ laude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0
+ -10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270310@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270310T193000
+DTEND;TZID=Europe/Amsterdam:20270310T230000
+SUMMARY:Darts competitie: D.V. Jobzz - Gold (thuis)
+DESCRIPTION:Week 12 · Overzetten naar competitie\nPirates 7 vs D.V. Jobz
+ z - Gold · aanvang 20:00 · Dezibel\, Wilhelminalaan 1\, Harmelen\n\nINW
+ ERPEN (10 min\, voor aanvang)\n· Vaste openingsbeurt: 3 beurten op de T2
+ 0 met vries-uitzwaai\n· 3 pijlen op D16\, D8 en D20\n\nTIJDENS\n· Bij s
+ panning niet sneller gooien\n· Routine + 'soepel' bij elke pijl op een d
+ ubbel\n\nNA AFLOOP: zeg 'competitie' in de Claude-chat met de uitslagen\,
+  gevoel 0-10 en piek-hartslag.
+LOCATION:Dezibel\, Wilhelminalaan 1\, Harmelen
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts competitie: D.V. Jobzz - Gold (thuis)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270311@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270311T193000
+DTEND;TZID=Europe/Amsterdam:20270311T203000
+SUMMARY:Darts Scoordag (60 min)
+DESCRIPTION:Week 12 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 35 min
+  (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spel\n⑦ Sin
+ gles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naar het doel
+ . 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik ga trainen
+ ' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\,
+  gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270312@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270312T193000
+DTEND;TZID=Europe/Amsterdam:20270312T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 12 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n④ Random Checkout – 15 mi
+ n (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot – 40 min 
+ (501\, double out\, niveau 8\, best of 3) · 4 potten met inzet\; verlies
+  1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet sneller gaan
+  gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na aflo
+ op de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en pie
+ k-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270313@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270313T193000
+DTEND;TZID=Europe/Amsterdam:20270313T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 12 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout – 20 min (
+ start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (standaard)\n⑨
+  X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 leg) · 4 leg
+ s met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwaai.\n\nLOGGE
+ N: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de eindscherme
+ n (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270314@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270314T193000
+DTEND;TZID=Europe/Amsterdam:20270314T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 12 · Overzetten naar competitie\n\nBLOKKEN (45 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (10 rondes\
+ , richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en stuur je we
+ ekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\;
+  stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwa
+ ai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270315@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270315T193000
+DTEND;TZID=Europe/Amsterdam:20270315T203000
+SUMMARY:Darts Doublesdag (60 min)
+DESCRIPTION:Week 13 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n④ Random Checkout – 20 min (alleen 2-
+ 40\, 3 pijlen\, 10 checkouts)\n③ Bob's 27 – 15 min (standaard)\n\nFOC
+ US: Richt op de binnenhelft van de dubbel. Vries-uitzwaai: arm 1 sec naar
+  het doel.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na af
+ loop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en p
+ iek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Doublesdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270316@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270316T193000
+DTEND;TZID=Europe/Amsterdam:20270316T203000
+SUMMARY:Darts Combi (60 min)
+DESCRIPTION:Week 13 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 10 min
+  (10 rondes\, richt T20)\n⑤ 121 Checkout – 20 min (start 61\, 6 pijle
+ n\, +2\, 10 rondes)\n⑧ X01 vs DartBot – 15 min (501\, double out\, ni
+ veau 8\, best of 3) · 2 potten\n⑨ X01 vs DartBot – 10 min (301\, dou
+ ble out\, niveau 8\, 1 leg) · 3 legs\n\nFOCUS: Elke pot begint met je va
+ ste openingsbeurt. Vries-uitzwaai.\n\nLOGGEN: zeg 'ik ga trainen' in de C
+ laude-chat\; stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0
+ -10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Combi (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270317@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270317T193000
+DTEND;TZID=Europe/Amsterdam:20270317T203000
+SUMMARY:Darts Scoordag (i.p.v. do) (60 min)
+DESCRIPTION:Week 13 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑥ Score Training – 35 min
+  (10 rondes\, richt T20) · 3 spellen\, 1e = vries-uitzwaai-spel\n⑦ Sin
+ gles Training – 20 min (willekeurig)\n\nFOCUS: Hand 1 sec naar het doel
+ . 3x boven de T20 = stop\, adem\, 'soepel'.\n\nLOGGEN: zeg 'ik ga trainen
+ ' in de Claude-chat\; stuur na afloop de eindschermen (foto/screenshot)\,
+  gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Scoordag (i.p.v. do) (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270318@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270318T193000
+DTEND;TZID=Europe/Amsterdam:20270318T230000
+SUMMARY:Darts competitie: De natte flights (uit)
+DESCRIPTION:Week 13 · Overzetten naar competitie\nPirates 7 vs De natte 
+ flights · aanvang 20:00 · Bowling en Pooltime Houten\n\nINWERPEN (10 mi
+ n\, voor aanvang)\n· Vaste openingsbeurt: 3 beurten op de T20 met vries-
+ uitzwaai\n· 3 pijlen op D16\, D8 en D20\n\nTIJDENS\n· Bij spanning niet
+  sneller gooien\n· Routine + 'soepel' bij elke pijl op een dubbel\n\nNA 
+ AFLOOP: zeg 'competitie' in de Claude-chat met de uitslagen\, gevoel 0-10
+  en piek-hartslag.
+LOCATION:Bowling en Pooltime Houten
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts competitie: De natte flights (uit)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270319@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270319T193000
+DTEND;TZID=Europe/Amsterdam:20270319T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 13 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n④ Random Checkout – 15 mi
+ n (alleen 2-40\, 3 pijlen\, 10 checkouts)\n⑧ X01 vs DartBot – 40 min 
+ (501\, double out\, niveau 8\, best of 3) · 4 potten met inzet\; verlies
+  1e leg = inzet dubbel\n\nFOCUS: Routine bij elke pijl. Niet sneller gaan
+  gooien.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\; stuur na aflo
+ op de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en pie
+ k-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270320@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270320T193000
+DTEND;TZID=Europe/Amsterdam:20270320T203000
+SUMMARY:Darts Drukdag (60 min)
+DESCRIPTION:Week 13 · Overzetten naar competitie\n\nBLOKKEN (60 min)\n
+ ① Around The Clock – 5 min (standaard)\n⑤ 121 Checkout – 20 min (
+ start 61\, 6 pijlen\, +2\, 10 rondes)\nRanked – 25 min (standaard)\n⑨
+  X01 vs DartBot – 10 min (301\, double out\, niveau 8\, 1 leg) · 4 leg
+ s met inzet\n\nFOCUS: Zelfde tempo als training. Vries-uitzwaai.\n\nLOGGE
+ N: zeg 'ik ga trainen' in de Claude-chat\; stuur na afloop de eindscherme
+ n (foto/screenshot)\, gevoel 0-10\, uitzwaai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Drukdag (60 min)
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-v2-20270321@darts-plan
+DTSTAMP:20261221T162131Z
+SEQUENCE:0
+DTSTART;TZID=Europe/Amsterdam:20270321T193000
+DTEND;TZID=Europe/Amsterdam:20270321T201500
+SUMMARY:Darts Licht + recap (45 min)
+DESCRIPTION:Week 13 · Overzetten naar competitie\n\nBLOKKEN (45 min)\n
+ ① Around The Clock – 5 min (standaard)\n② Doubles Training – 20 m
+ in (laag naar hoog\, bull uit)\n⑥ Score Training – 10 min (10 rondes\
+ , richt T20)\n\nFOCUS: Recap 10 min: film 30 sec van opzij en stuur je we
+ ekcijfers naar Claude.\n\nLOGGEN: zeg 'ik ga trainen' in de Claude-chat\;
+  stuur na afloop de eindschermen (foto/screenshot)\, gevoel 0-10\, uitzwa
+ ai x/10 en piek-hartslag.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Darts Licht + recap (45 min)
+TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 END:VCALENDAR
